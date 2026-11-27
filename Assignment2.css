@@ -1,0 +1,34 @@
+#X{
+    background-color: black;
+    padding: 20px;
+}
+#Y{
+    background-color: gray;
+    text-align: center;
+
+}
+#Z{
+    text-align: center;
+    border: 2px solid;
+    border-radius: 7px;
+    background-color: rgb(245, 255, 58);
+    width: 700px;
+    height: 100px;
+    margin: auto;
+}
+.Box{
+    text-align: center;
+    background-color: aliceblue;
+    height: 300px;
+    width: 500px;
+    margin: auto;
+    padding-top: 10px;
+    alignment-baseline: central;
+}
+.table{
+    margin-left: 38px;
+    width: 400px;
+}
+.text{
+    color: white;
+}
